@@ -8,5 +8,6 @@ Predict a continuous health measure from multiple numerical features with ordina
 - Run: `pip install -r requirements.txt`, then `python main.py`.
 - Concepts learned: multiple predictors, coefficients, train/test splitting, and regression metrics.
 - Limitations: the standardized dataset is small and intended for teaching, not clinical use.
-- Retrospective curriculum date: 2023-02-22 (week 5).
+- Retrospective curriculum date: 2023-02-22 (week 4).
+
 

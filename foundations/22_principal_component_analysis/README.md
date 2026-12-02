@@ -8,5 +8,6 @@ Reduce standardized wine measurements to two principal components and compare th
 - Run: `pip install -r requirements.txt`, then `python main.py`.
 - Concepts learned: variance, orthogonal components, dimensionality reduction, and scaling.
 - Limitations: the projection preserves only two dimensions and may hide class structure in other directions.
-- Retrospective curriculum date: 2023-04-12 (week 12).
+- Retrospective curriculum date: 2023-04-12 (week 11).
+
 

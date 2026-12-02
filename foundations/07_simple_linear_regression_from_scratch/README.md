@@ -8,5 +8,6 @@ Fit a straight line to one feature by implementing the intercept, slope updates,
 - Run: `pip install -r requirements.txt`, then `python main.py`.
 - Concepts learned: linear model equation, gradients, learning rate, and holdout evaluation.
 - Limitations: the single feature is standardized and the learned line is not a clinical prediction tool.
-- Retrospective curriculum date: 2023-02-22 (week 5).
+- Retrospective curriculum date: 2023-02-22 (week 4).
+
 

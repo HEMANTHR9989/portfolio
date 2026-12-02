@@ -8,5 +8,6 @@ Estimate California district median house values from census-derived housing fea
 - Run: `pip install -r requirements.txt`, then `python main.py`.
 - Concepts learned: regression workflow, preprocessing without leakage, and regression evaluation.
 - Limitations: the target is in units of $100,000 and is capped; district-level data does not represent current individual home prices.
-- Retrospective curriculum date: 2023-03-01 (week 6).
+- Retrospective curriculum date: 2023-03-01 (week 5).
+
 

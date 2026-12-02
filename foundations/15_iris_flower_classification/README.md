@@ -8,5 +8,6 @@ Classify Iris flowers from four measurements with multiclass logistic regression
 - Run: `pip install -r requirements.txt`, then `python main.py`.
 - Concepts learned: multiclass classification, feature scaling, and confusion matrices.
 - Limitations: the dataset is small and clean compared with field measurements.
-- Retrospective curriculum date: 2023-03-22 (week 9).
+- Retrospective curriculum date: 2023-03-22 (week 8).
+
 

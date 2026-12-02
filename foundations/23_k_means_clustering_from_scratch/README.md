@@ -8,5 +8,6 @@ Implement K-means with NumPy by assigning rows to their nearest centroid and rep
 - Run: `pip install -r requirements.txt`, then `python main.py`.
 - Concepts learned: Euclidean distance, centroid updates, convergence, and inertia.
 - Limitations: a single random initialization can reach a local solution; the number of clusters is chosen in advance.
-- Retrospective curriculum date: 2023-04-19 (week 13).
+- Retrospective curriculum date: 2023-04-19 (week 12).
+
 

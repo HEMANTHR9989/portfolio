@@ -8,5 +8,6 @@ Demonstrate binary classification by predicting whether the built-in diabetes me
 - Run: `pip install -r requirements.txt`, then `python main.py`.
 - Concepts learned: binary labels, stratified splits, scaling, and classification metrics.
 - Limitations: the original dataset target is continuous; the median split is an educational proxy and is not a medical diagnosis.
-- Retrospective curriculum date: 2023-03-29 (week 10).
+- Retrospective curriculum date: 2023-03-29 (week 9).
+
 

@@ -8,5 +8,6 @@ Group retail customers by purchase frequency, total spend, and average unit pric
 - Run: `pip install -r requirements.txt`, then `python main.py`.
 - Concepts learned: customer-level aggregation, feature scaling, and unsupervised segmentation.
 - Limitations: this small sample is not the full UCI dataset; clusters are descriptive groups, not validated customer types.
-- Retrospective curriculum date: 2023-04-19 (week 13).
+- Retrospective curriculum date: 2023-04-19 (week 12).
+
 
