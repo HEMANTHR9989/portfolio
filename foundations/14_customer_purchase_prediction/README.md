@@ -8,4 +8,5 @@ Predict whether an online shopping session ends in a purchase using session beha
 - Run: `pip install -r requirements.txt`, then `python main.py`.
 - Concepts learned: binary classification, categorical preprocessing, class imbalance, and leakage-safe pipelines.
 - Limitations: session data is historical and predictive performance may change with visitor behavior.
-- Retrospective curriculum date: 2023-03-22 (week 8).
+- Retrospective curriculum date: 2023-03-15 (week 8).
+

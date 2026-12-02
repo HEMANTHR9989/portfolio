@@ -8,4 +8,5 @@ Classify wine cultivar labels from chemical measurements using a shallow decisio
 - Run: `pip install -r requirements.txt`, then `python main.py`.
 - Concepts learned: decision rules, tree depth, multiclass classification, and overfitting control.
 - Limitations: a shallow tree is easier to explain but may not capture every pattern in the data.
-- Retrospective curriculum date: 2023-04-05 (week 10).
+- Retrospective curriculum date: 2023-03-29 (week 10).
+

@@ -1,9 +1,18 @@
+import io
+import zipfile
+import urllib.request
 import pandas as pd
 import matplotlib.pyplot as plt
 
-# Read the UCI mathematics-course data; fields are separated with semicolons.
+# Download UCI's archive, which contains a nested ZIP with both course tables.
 data_url = "https://archive.ics.uci.edu/static/public/320/student+performance.zip"
-df = pd.read_csv(data_url, compression="zip", sep=";")
+with urllib.request.urlopen(data_url, timeout=30) as response:
+    outer_archive_bytes = response.read()
+with zipfile.ZipFile(io.BytesIO(outer_archive_bytes)) as outer_archive:
+    student_archive_bytes = outer_archive.read("student.zip")
+with zipfile.ZipFile(io.BytesIO(student_archive_bytes)) as student_archive:
+    mathematics_csv = student_archive.read("student-mat.csv")
+df = pd.read_csv(io.BytesIO(mathematics_csv), sep=";")
 
 # Inspect rows, types, and missing values before drawing conclusions.
 print(df.head())

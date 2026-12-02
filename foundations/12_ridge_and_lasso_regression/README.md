@@ -8,4 +8,5 @@ Compare L2 and L1 regularized linear models on the same regression data split.
 - Run: `pip install -r requirements.txt`, then `python main.py`.
 - Concepts learned: regularization, coefficient shrinkage, and leakage-safe preprocessing.
 - Limitations: alpha values are illustrative and are not tuned with cross-validation.
-- Retrospective curriculum date: 2023-03-15 (week 7).
+- Retrospective curriculum date: 2023-03-08 (week 7).
+

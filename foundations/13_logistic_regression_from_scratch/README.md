@@ -8,4 +8,5 @@ Implement binary logistic regression with NumPy using the sigmoid function and c
 - Run: `pip install -r requirements.txt`, then `python main.py`.
 - Concepts learned: sigmoid probabilities, cross-entropy gradient, and classification thresholds.
 - Limitations: this educational model is not intended for medical diagnosis.
-- Retrospective curriculum date: 2023-03-22 (week 8).
+- Retrospective curriculum date: 2023-03-15 (week 8).
+

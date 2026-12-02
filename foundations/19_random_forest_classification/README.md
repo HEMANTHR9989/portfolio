@@ -8,4 +8,5 @@ Classify diagnostic examples with an ensemble of decision trees and inspect its 
 - Run: `pip install -r requirements.txt`, then `python main.py`.
 - Concepts learned: bagging, tree ensembles, feature importance, and classification evaluation.
 - Limitations: dataset predictions are for learning and are not suitable for medical decisions.
-- Retrospective curriculum date: 2023-04-12 (week 11).
+- Retrospective curriculum date: 2023-04-05 (week 11).
+

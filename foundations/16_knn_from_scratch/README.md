@@ -8,4 +8,5 @@ Implement the KNN prediction rule with NumPy distances, neighbor selection, and 
 - Run: `pip install -r requirements.txt`, then `python main.py`.
 - Concepts learned: Euclidean distance, nearest neighbors, majority voting, and feature scaling.
 - Limitations: prediction is intentionally written as a simple loop and can be slow on large datasets.
-- Retrospective curriculum date: 2023-03-29 (week 9).
+- Retrospective curriculum date: 2023-03-22 (week 9).
+

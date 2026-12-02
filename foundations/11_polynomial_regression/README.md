@@ -8,4 +8,5 @@ Fit a degree-two curve to one numerical feature by expanding it into polynomial 
 - Run: `pip install -r requirements.txt`, then `python main.py`.
 - Concepts learned: nonlinear feature relationships and polynomial feature expansion.
 - Limitations: a degree-two curve is a teaching example; the small dataset does not establish a causal relationship.
-- Retrospective curriculum date: 2023-03-15 (week 7).
+- Retrospective curriculum date: 2023-03-08 (week 7).
+
