@@ -5,7 +5,7 @@ const account=required('CLOUDFLARE_ACCOUNT_ID',/^[a-f0-9]{24,64}$/i);
 const database=required('CLOUDFLARE_D1_DATABASE_ID',/^[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12}$/i);
 if(database==='00000000-0000-4000-8000-000000000000')throw new Error('The preview database cannot be deployed.');
 const bucket=required('CLOUDFLARE_R2_BUCKET',/^[a-z0-9][a-z0-9-]{1,61}[a-z0-9]$/);
-const name=process.env.CLOUDFLARE_WORKER_NAME||'hemanth-portfolio';
+const name=process.env.CLOUDFLARE_WORKER_NAME||'www';
 if(!/^[a-z][a-z0-9-]{0,62}$/.test(name))throw new Error('Invalid Worker name.');
 const file=resolve('dist/server/wrangler.json');
 const config=JSON.parse(await readFile(file,'utf8'));

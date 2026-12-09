@@ -1,10 +1,13 @@
 # Deploy to your own Cloudflare account
 
-Status: deployment tooling prepared; GitHub repository and Cloudflare resources still need account access.
-The existing public Sites URL remains live. No domain or production data has been moved.
+Status: deployed to the owner's Cloudflare account with automatic GitHub deployments enabled.
+Public URL: https://www.hemanthrachaboyina.workers.dev
+Admin URL: https://www.hemanthrachaboyina.workers.dev/admin
+Worker name and GitHub variable CLOUDFLARE_WORKER_NAME: www.
+The account subdomain is hemanthrachaboyina. The former hemanthrachaboyinacode.workers.dev addresses no longer route to this Worker.
 
 ## Architecture
-Private GitHub repository -> GitHub Actions -> Cloudflare Worker.
+GitHub repository -> GitHub Actions -> Cloudflare Worker.
 D1 stores editable content and sessions. R2 stores uploaded media.
 Changes through /admin do not need a Git commit or deployment.
 The current application and pinned dependency lockfile are retained.
